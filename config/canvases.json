@@ -1,0 +1,442 @@
+[
+  {
+    "id": "model",
+    "title": "Model",
+    "columns": 10,
+    "rows": 3,
+    "boxes": [
+      {
+        "id": "customers",
+        "title": "Customers",
+        "color": "red",
+        "column": [9, 2],
+        "row": [1, 2]
+      },
+      {
+        "id": "problems",
+        "title": "Problems",
+        "color": "red",
+        "column": [1, 2],
+        "row": [1, 2]
+      },
+      {
+        "id": "unique-value-proposition",
+        "title": "Unique Value Proposition",
+        "color": "blue",
+        "column": [5, 2],
+        "row": [1, 2]
+      },
+      {
+        "id": "solution",
+        "title": "Solution",
+        "color": "blue",
+        "column": [3, 2],
+        "row": [1, 1]
+      },
+      {
+        "id": "channels",
+        "title": "Channels",
+        "color": "green",
+        "column": [7, 2],
+        "row": [2, 1]
+      },
+      {
+        "id": "revenue-streams",
+        "title": "Revenue Streams",
+        "color": "yellow",
+        "column": [6, 5],
+        "row": [3, 1]
+      },
+      {
+        "id": "cost-structure",
+        "title": "Cost Structure",
+        "color": "yellow",
+        "column": [1, 5],
+        "row": [3, 1]
+      },
+      {
+        "id": "key-metrics",
+        "title": "Key Metrics",
+        "color": "blue",
+        "column": [3, 2],
+        "row": [2, 1]
+      },
+      {
+        "id": "unfair-advantage",
+        "title": "Unfair Advantage",
+        "color": "green",
+        "column": [7, 2],
+        "row": [1, 1]
+      }
+    ]
+  },
+  {
+    "id": "desirability",
+    "title": "Desirability",
+    "columns": 10,
+    "rows": 4,
+    "boxes": [
+      {
+        "id": "customer",
+        "title": "Customer",
+        "color": "blue",
+        "column": [1, 5],
+        "row": [1, 1]
+      },
+      {
+        "id": "desired-outcome",
+        "title": "Desired Outcome",
+        "color": "blue",
+        "column": [6, 5],
+        "row": [1, 1]
+      },
+      {
+        "id": "old-way",
+        "title": "Old Way",
+        "color": "red",
+        "column": [1, 4],
+        "row": [2, 1]
+      },
+      {
+        "id": "switching-trigger",
+        "title": "Switching Trigger",
+        "color": "yellow",
+        "column": [5, 2],
+        "row": [2, 3]
+      },
+      {
+        "id": "new-way",
+        "title": "New Way",
+        "color": "green",
+        "column": [7, 4],
+        "row": [2, 1]
+      },
+      {
+        "id": "inertia",
+        "title": "Inertia",
+        "color": "red",
+        "column": [1, 2],
+        "row": [3, 2]
+      },
+      {
+        "id": "friction",
+        "title": "Friction",
+        "color": "red",
+        "column": [3, 2],
+        "row": [3, 2]
+      },
+      {
+        "id": "push",
+        "title": "Push",
+        "color": "green",
+        "column": [7, 2],
+        "row": [3, 2]
+      },
+      {
+        "id": "pull",
+        "title": "Pull",
+        "color": "green",
+        "column": [9, 2],
+        "row": [3, 2]
+      }
+    ]
+  },
+  {
+    "id": "viability",
+    "title": "Viability",
+    "columns": 3,
+    "rows": 4,
+    "boxes": [
+      {
+        "id": "target-profit",
+        "title": "Target Profit",
+        "color": "blue",
+        "column": [1, 1],
+        "row": [1, 1]
+      },
+      {
+        "id": "deliverable-unit",
+        "title": "Deliverable Unit",
+        "color": "green",
+        "column": [1, 3],
+        "row": [2, 1]
+      },
+      {
+        "id": "revenue-per-unit",
+        "title": "Revenue per Unit",
+        "color": "yellow",
+        "column": [1, 1],
+        "row": [3, 1]
+      },
+      {
+        "id": "costs-per-unit",
+        "title": "Costs per Unit",
+        "color": "yellow",
+        "column": [2, 1],
+        "row": [3, 1]
+      },
+      {
+        "id": "margin-per-unit",
+        "title": "Margin per Unit",
+        "color": "yellow",
+        "column": [3, 1],
+        "row": [3, 1]
+      },
+      {
+        "id": "fixed-costs",
+        "title": "Fixed Costs",
+        "color": "red",
+        "column": [1, 3],
+        "row": [4, 1]
+      },
+      {
+        "id": "target-units",
+        "title": "Target Units",
+        "color": "blue",
+        "column": [2, 1],
+        "row": [1, 1]
+      },
+      {
+        "id": "target-revenue",
+        "title": "Target Revenue",
+        "color": "blue",
+        "column": [3, 1],
+        "row": [1, 1]
+      }
+    ]
+  },
+  {
+    "id": "feasibility",
+    "title": "Feasibility",
+    "columns": 3,
+    "rows": 4,
+    "boxes": [
+      {
+        "id": "later-goal",
+        "title": "Later: Goal",
+        "color": "red",
+        "column": [3, 1],
+        "row": [1, 1]
+      },
+      {
+        "id": "later-metrics",
+        "title": "Later: Metrics",
+        "color": "red",
+        "column": [3, 1],
+        "row": [2, 1]
+      },
+      {
+        "id": "next-goal",
+        "title": "Next: Goal",
+        "color": "yellow",
+        "column": [2, 1],
+        "row": [1, 1]
+      },
+      {
+        "id": "next-metrics",
+        "title": "Next: Metrics",
+        "color": "yellow",
+        "column": [2, 1],
+        "row": [2, 1]
+      },
+      {
+        "id": "now-goal",
+        "title": "Now: Goal",
+        "color": "green",
+        "column": [1, 1],
+        "row": [1, 1]
+      },
+      {
+        "id": "now-metrics",
+        "title": "Now: Metrics",
+        "color": "green",
+        "column": [1, 1],
+        "row": [2, 1]
+      },
+      {
+        "id": "now-do",
+        "title": "Now: Do",
+        "color": "green",
+        "column": [1, 1],
+        "row": [3, 1]
+      },
+      {
+        "id": "now-dont",
+        "title": "Now: Don’t",
+        "color": "green",
+        "column": [1, 1],
+        "row": [4, 1]
+      },
+      {
+        "id": "next-do",
+        "title": "Next: Do",
+        "color": "yellow",
+        "column": [2, 1],
+        "row": [3, 1]
+      },
+      {
+        "id": "next-dont",
+        "title": "Next: Don’t",
+        "color": "yellow",
+        "column": [2, 1],
+        "row": [4, 1]
+      },
+      {
+        "id": "later-do",
+        "title": "Later: Do",
+        "color": "red",
+        "column": [3, 1],
+        "row": [3, 1]
+      },
+      {
+        "id": "later-dont",
+        "title": "Later: Don’t",
+        "color": "red",
+        "column": [3, 1],
+        "row": [4, 1]
+      }
+    ]
+  },
+  {
+    "id": "offer",
+    "title": "Offer",
+    "columns": 6,
+    "rows": 4,
+    "boxes": [
+      {
+        "id": "customer",
+        "title": "Customer",
+        "color": "red",
+        "column": [1, 2],
+        "row": [1, 1]
+      },
+      {
+        "id": "offer",
+        "title": "Offer",
+        "color": "red",
+        "column": [3, 2],
+        "row": [1, 1]
+      },
+      {
+        "id": "price",
+        "title": "Price",
+        "color": "red",
+        "column": [5, 2],
+        "row": [1, 1]
+      },
+      {
+        "id": "value-promise",
+        "title": "Value Promise",
+        "color": "green",
+        "column": [1, 3],
+        "row": [2, 1]
+      },
+      {
+        "id": "value-confidence",
+        "title": "Value Confidence",
+        "color": "green",
+        "column": [4, 3],
+        "row": [2, 1]
+      },
+      {
+        "id": "time-to-value",
+        "title": "Time to Value",
+        "color": "yellow",
+        "column": [1, 3],
+        "row": [3, 1]
+      },
+      {
+        "id": "effort-to-value",
+        "title": "Effort to Value",
+        "color": "yellow",
+        "column": [4, 3],
+        "row": [3, 1]
+      },
+      {
+        "id": "urgency",
+        "title": "Urgency",
+        "color": "blue",
+        "column": [1, 2],
+        "row": [4, 1]
+      },
+      {
+        "id": "guarantees",
+        "title": "Guarantees",
+        "color": "blue",
+        "column": [3, 2],
+        "row": [4, 1]
+      },
+      {
+        "id": "bonuses",
+        "title": "Bonuses",
+        "color": "blue",
+        "column": [5, 2],
+        "row": [4, 1]
+      }
+    ]
+  },
+  {
+    "id": "plan",
+    "title": "Plan",
+    "columns": 15,
+    "rows": 4,
+    "boxes": [
+      {
+        "id": "constraint",
+        "title": "Constraint",
+        "color": "red",
+        "column": [1, 5],
+        "row": [1, 1]
+      },
+      {
+        "id": "hypothesis",
+        "title": "Hypothesis",
+        "color": "green",
+        "column": [6, 5],
+        "row": [1, 1]
+      },
+      {
+        "id": "deadline",
+        "title": "Deadline",
+        "color": "yellow",
+        "column": [11, 5],
+        "row": [1, 1]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "color": "blue",
+        "column": [1, 3],
+        "row": [2, 3]
+      },
+      {
+        "id": "build",
+        "title": "Build",
+        "color": "blue",
+        "column": [4, 3],
+        "row": [2, 3]
+      },
+      {
+        "id": "operate",
+        "title": "Operate",
+        "color": "blue",
+        "column": [7, 3],
+        "row": [2, 3]
+      },
+      {
+        "id": "sell",
+        "title": "Sell",
+        "color": "blue",
+        "column": [10, 3],
+        "row": [2, 3]
+      },
+      {
+        "id": "grow",
+        "title": "Grow",
+        "color": "blue",
+        "column": [13, 3],
+        "row": [2, 3]
+      }
+    ]
+  }
+]

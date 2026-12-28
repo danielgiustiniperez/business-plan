@@ -17,8 +17,8 @@ The design/ folder holds mockups of all the application's views. The application
 - "Export" button: Exports all the canvases' data as JSON, mainly as a way to feed everything to other AI tools.
 - "Offer" tab option: This tab supports at least one and up to three different offer canvases for different customers. The top left lists the canvases that exist and allows the user to select them. The top right lists a "plus" icon to create a new offer canvas, a "pencil" icon to rename the current one, and a "trash" icon to delete the current one.
 - "Offer" tab options modal: The icon buttons on the top right all invoke virtually the same modal with a brief description, a text field, and a confirmation button. Creating a canvas asks for the new offer's name, editing one changes it, and deleting one asks for the name to confirm.
-- "Check this box" alert: Some boxes are coupled to related boxes on another canvas. Linked boxes store each other's value hashes and show this alert whenever a linked box's current hash differs from the stored hash. Tapping the alert or updating the box make the alert go away.
-- Box linking: The actual links will be added to the configuration once the mechanism is built. A link to a box on the "Offer" canvas connects to every offer canvas, in both directions, and linked boxes should store the hash of the concatenated values from all offer canvases.
+- "Check this box" alert: Some boxes depend on related boxes on another canvas. Links are one-way ("when this box changes, check that one"). The dependent box stores the hash of the watched box's value and shows this alert whenever the current hash differs from the stored one. Tapping the alert or updating the box make the alert go away. Blank boxes never show the alert.
+- Box linking: The actual links will be added to the configuration once the mechanism is built. A two-way relationship is written as two links. A link involving a box on the "Offer" canvas applies to every offer canvas, and boxes watching one should store the hash of the concatenated values from all offer canvases.
 
 ## Tech Stack
 

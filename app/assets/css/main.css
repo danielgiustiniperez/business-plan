@@ -1,0 +1,45 @@
+@import "@fontsource-variable/inter";
+@import "@fontsource-variable/space-grotesk";
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter Variable", sans-serif;
+  --font-display: "Space Grotesk Variable", sans-serif;
+
+  --color-line: #555555;
+  --color-muted: #aaaaaa;
+  --color-placeholder: #555555;
+  --color-attention: #8c1d1c;
+  --color-success: #1c8d1c;
+
+  --color-box-red: #f2d9d9;
+  --color-box-blue: #d9d9f2;
+  --color-box-green: #d9f2d9;
+  --color-box-yellow: #f2f2d9;
+}
+
+@layer base {
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+}
+
+/* Shared motion and keyboard focus for everything clickable. Hover colors are set per component. */
+@utility interactive {
+  transition-property: color, background-color, box-shadow, filter, opacity, scale;
+  transition-duration: 150ms;
+  transition-timing-function: ease-out;
+
+  &:focus-visible {
+    outline: 2px solid black;
+    outline-offset: 2px;
+  }
+
+  &:not(:disabled):active {
+    scale: 0.96;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+  }
+}

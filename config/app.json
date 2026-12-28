@@ -1,0 +1,7 @@
+{
+  "autoSave": { "debounceMilliseconds": 800, "maxWaitMilliseconds": 5000 },
+  "offers": { "maximum": 3, "defaultName": "Offer 1", "nameMaximumLength": 40 },
+  "text": { "businessNameMaximumLength": 120, "boxMaximumLength": 20000 },
+  "session": { "cookieName": "business-plan-session", "maxAgeSeconds": 2592000 },
+  "login": { "maximumFailedAttempts": 10, "windowSeconds": 60 }
+}
