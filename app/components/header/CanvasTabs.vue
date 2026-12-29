@@ -15,9 +15,7 @@ const tabs = computed(() =>
 </script>
 
 <template>
-  <nav
-    class="flex h-13 shrink-0 items-center gap-4 overflow-x-auto border-b-2 border-line px-8"
-  >
+  <nav class="flex h-13 shrink-0 items-center gap-4 overflow-x-auto border-b-2 border-line px-8">
     <NuxtLink
       v-for="tab in tabs"
       :key="tab.id"
