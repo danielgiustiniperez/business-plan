@@ -36,6 +36,11 @@ const placement = computed(() => ({
 function onInput(event: Event) {
   setBoxValue(props.location, (event.target as HTMLTextAreaElement).value)
 }
+
+/** Trimmed on leaving the box, because trimming while typing would remove the space between words. */
+function onChange() {
+  if (value.value !== value.value.trim()) setBoxValue(props.location, value.value.trim())
+}
 </script>
 
 <template>
@@ -61,6 +66,7 @@ function onInput(event: Event) {
       placeholder="Type something..."
       class="min-h-0 w-full flex-1 resize-none overflow-y-auto bg-transparent text-base leading-5 outline-none placeholder:text-placeholder"
       @input="onInput"
+      @change="onChange"
     />
   </section>
 </template>

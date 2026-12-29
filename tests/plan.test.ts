@@ -41,6 +41,12 @@ describe('stored data', () => {
     expect(planSchema.parse(plan).canvases.model.customers).toEqual({ value: '', seenHashes: {} })
   })
 
+  it('trims the whitespace around box values', () => {
+    const plan = createEmptyPlan('first')
+    plan.canvases.model.customers!.value = '  Founders\n\nTeams \n'
+    expect(planSchema.parse(plan).canvases.model.customers!.value).toBe('Founders\n\nTeams')
+  })
+
   it('exports every canvas without internal hashes', () => {
     const exported = buildExport(createEmptyPlan('first'), new Date(0))
     expect(exported.canvases.map(canvas => canvas.canvas)).toEqual(canvasDefinitions.map(canvas => canvas.title))

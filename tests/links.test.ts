@@ -61,6 +61,12 @@ describe('box linking', () => {
     expect(needsAttention(plan, persona, links)).toBe(false)
   })
 
+  it('ignores whitespace around a linked value', () => {
+    const plan = createFilledPlan()
+    updateBoxValue(plan, customers, ' Draft\n', links)
+    expect(needsAttention(plan, persona, links)).toBe(false)
+  })
+
   it('connects a link to every offer canvas', () => {
     const plan = createFilledPlan()
     updateBoxValue(plan, channels, 'Newsletter', links)
@@ -81,6 +87,31 @@ describe('box linking', () => {
     acknowledgeBox(plan, channels, links)
     deleteOffer(plan, 'third')
     expect(needsAttention(plan, channels, links)).toBe(true)
+  })
+
+  it('keeps a link between two offer boxes within the same offer', () => {
+    const withinOffer: BoxLink[] = [{ when: 'offer.customer', check: 'offer.price' }]
+    const price = (offerId: string): BoxLocation => ({ canvasId: 'offer', offerId, boxId: 'price' })
+    const plan = createFilledPlan()
+    for (const offerId of ['first', 'second']) updateBoxValue(plan, price(offerId), '10', withinOffer)
+
+    updateBoxValue(plan, offerCustomer('first'), 'Founders', withinOffer)
+    expect(needsAttention(plan, price('first'), withinOffer)).toBe(true)
+    expect(needsAttention(plan, price('second'), withinOffer)).toBe(false)
+
+    acknowledgeBox(plan, price('first'), withinOffer)
+    expect(needsAttention(plan, price('first'), withinOffer)).toBe(false)
+  })
+
+  it('alerts the margin when the configured revenue per unit changes', () => {
+    const revenue: BoxLocation = { canvasId: 'viability', boxId: 'revenue-per-unit' }
+    const margin: BoxLocation = { canvasId: 'viability', boxId: 'margin-per-unit' }
+    const plan = createEmptyPlan('first')
+    updateBoxValue(plan, revenue, '50')
+    updateBoxValue(plan, margin, '20')
+
+    updateBoxValue(plan, revenue, '60')
+    expect(needsAttention(plan, margin)).toBe(true)
   })
 
   it('only alerts in the direction of the link', () => {

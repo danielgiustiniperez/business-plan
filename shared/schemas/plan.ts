@@ -6,7 +6,7 @@ import { createEmptyBox } from '../domain/boxes'
 import { canvasDefinitions, getCanvasDefinition } from '../utils/canvases'
 
 const boxSchema = z.object({
-  value: z.string().max(appConfig.text.boxMaximumLength),
+  value: z.string().trim().max(appConfig.text.boxMaximumLength),
   seenHashes: z.record(z.string(), z.string()).transform(hashes => hashes as Partial<Record<BoxReference, string>>),
 })
 

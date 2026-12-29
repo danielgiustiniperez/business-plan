@@ -52,8 +52,11 @@ Links are one-way and not chained. For a two-way relationship, add a second entr
 boxes swapped.
 
 The `check` box shows "Check this box" when the `when` box changed since the `check` box was last
-edited or dismissed. An `offer.*` reference covers that box on every offer. A newly added link
-alerts right away if the `when` box already has content. Blank boxes never show the alert.
+edited or dismissed. A newly added link alerts right away if the `when` box already has content.
+Blank boxes never show the alert.
+
+An `offer.*` reference covers that box on every offer. The exception is a link between two
+`offer.*` boxes, which stays within the same offer.
 
 ## Structure
 

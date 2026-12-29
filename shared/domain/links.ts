@@ -9,13 +9,19 @@ export function getWatchedReferences(reference: BoxReference, links: BoxLink[] =
   return links.filter(link => link.check === reference).map(link => link.when)
 }
 
-/** An offer reference stands for that box on every offer canvas, concatenated. */
-export function getReferencedValue(plan: Plan, reference: BoxReference): string {
+/**
+ * Seen from another canvas, an offer reference stands for that box on every offer canvas,
+ * concatenated. Seen from an offer canvas, it stands for that box on the same offer.
+ */
+function getReferencedValue(plan: Plan, reference: BoxReference, location: BoxLocation): string {
   const [canvasId, boxId] = reference.split('.') as [StaticCanvasId | 'offer', string]
   if (canvasId === 'offer') {
-    return plan.offers.map(offer => offer.boxes[boxId]?.value ?? '').join('')
+    const offers = location.canvasId === 'offer'
+      ? plan.offers.filter(offer => offer.id === location.offerId)
+      : plan.offers
+    return offers.map(offer => offer.boxes[boxId]?.value.trim() ?? '').join('')
   }
-  return plan.canvases[canvasId][boxId]?.value ?? ''
+  return plan.canvases[canvasId][boxId]?.value.trim() ?? ''
 }
 
 export function needsAttention(plan: Plan, location: BoxLocation, links: BoxLink[] = boxLinks): boolean {
@@ -24,7 +30,7 @@ export function needsAttention(plan: Plan, location: BoxLocation, links: BoxLink
   if (!box?.value.trim()) return false
   return getWatchedReferences(toBoxReference(location), links).some((reference) => {
     const seenHash = box.seenHashes[reference] ?? hashText('')
-    return seenHash !== hashText(getReferencedValue(plan, reference))
+    return seenHash !== hashText(getReferencedValue(plan, reference, location))
   })
 }
 
@@ -34,7 +40,7 @@ export function acknowledgeBox(plan: Plan, location: BoxLocation, links: BoxLink
   box.seenHashes = Object.fromEntries(
     getWatchedReferences(toBoxReference(location), links).map(reference => [
       reference,
-      hashText(getReferencedValue(plan, reference)),
+      hashText(getReferencedValue(plan, reference, location)),
     ]),
   )
 }
