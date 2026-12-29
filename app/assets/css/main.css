@@ -24,16 +24,23 @@
   }
 }
 
-/* Shared motion and keyboard focus for everything clickable. Hover colors are set per component. */
+/* Hover and keyboard focus always look the same. */
+@custom-variant highlight (&:not(:disabled):is(:hover, :focus-visible));
+
+@utility highlight-ring {
+  outline: 4px solid transparent;
+
+  @variant highlight {
+    outline-color: rgb(0 0 0 / 15%);
+  }
+}
+
+/* Shared motion and ring for everything clickable. Highlight colors are set per component. */
 @utility interactive {
-  transition-property: color, background-color, box-shadow, filter, opacity, scale;
+  @apply highlight-ring;
+  transition-property: color, background-color, outline-color, filter, opacity, scale;
   transition-duration: 150ms;
   transition-timing-function: ease-out;
-
-  &:focus-visible {
-    outline: 2px solid black;
-    outline-offset: 2px;
-  }
 
   &:not(:disabled):active {
     scale: 0.96;

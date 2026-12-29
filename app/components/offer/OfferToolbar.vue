@@ -22,8 +22,8 @@ const actions = computed(() => [
         v-for="offer in plan?.offers"
         :key="offer.id"
         type="button"
-        class="interactive hover:ring-4 hover:ring-black/15 flex h-10 items-center gap-2 rounded-full border-2 px-4 font-display text-base font-bold tracking-wider"
-        :class="offer.id === selectedOffer?.id ? 'border-black bg-muted' : 'border-line text-line hover:bg-black/5'"
+        class="interactive flex h-10 items-center gap-2 rounded-full border-2 px-4 font-display text-base font-bold tracking-wider"
+        :class="offer.id === selectedOffer?.id ? 'border-black bg-muted' : 'border-line text-line highlight:bg-black/5'"
         :aria-pressed="offer.id === selectedOffer?.id"
         @click="selectedOfferId = offer.id"
       >
@@ -40,7 +40,7 @@ const actions = computed(() => [
         :aria-label="action.label"
         :title="action.label"
         :disabled="!action.isEnabled"
-        class="interactive flex rounded-full enabled:hover:text-black enabled:hover:bg-black/10 enabled:hover:ring-4 enabled:hover:ring-black/10 disabled:opacity-30"
+        class="interactive flex rounded-full highlight:text-black highlight:bg-black/10 disabled:opacity-30"
         @click="dialogMode = action.mode"
       >
         <AppIcon

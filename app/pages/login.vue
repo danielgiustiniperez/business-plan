@@ -51,7 +51,7 @@ async function onSubmit() {
         required
         aria-label="Password"
         placeholder="Password"
-        class="h-14 rounded-lg border-2 border-line px-4"
+        class="h-14 rounded-lg border-2 border-line px-4 highlight-ring transition-colors duration-150 ease-out motion-reduce:transition-none"
       >
       <p
         v-if="errorMessage"

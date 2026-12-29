@@ -53,12 +53,12 @@ function onSubmit() {
         autofocus
         aria-label="Offer name"
         :maxlength="appConfig.offers.nameMaximumLength"
-        class="rounded-lg border-2 border-line px-3 py-2 outline-none transition-[border-color,box-shadow] duration-150 ease-out hover:ring-4 hover:ring-black/10 focus:border-black focus:ring-4 focus:ring-black/15 motion-reduce:transition-none"
+        class="rounded-lg border-2 border-line px-3 py-2 highlight-ring transition-colors duration-150 ease-out motion-reduce:transition-none"
       >
       <div class="flex justify-end gap-4">
         <button
           type="button"
-          class="interactive rounded-lg px-3 hover:bg-black/5 hover:ring-4 hover:ring-black/5 font-display font-bold tracking-wider"
+          class="interactive rounded-lg px-3 highlight:bg-black/5 font-display font-bold tracking-wider"
           @click="emit('close')"
         >
           Cancel
