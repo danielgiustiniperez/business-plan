@@ -10,8 +10,10 @@ function onInput(event: Event) {
 </script>
 
 <template>
-  <h1 class="flex min-w-0 flex-1 items-baseline gap-[0.4em] font-display text-xl font-bold tracking-widest">
-    <span class="shrink-0">Business Plan •</span>
+  <h1
+    class="flex min-w-0 flex-1 items-baseline gap-[0.4em] font-display text-xl font-bold tracking-widest"
+  >
+    <span class="shrink-0">Business Plan -</span>
     <input
       :value="plan?.businessName"
       :disabled="!plan"

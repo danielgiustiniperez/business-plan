@@ -2,7 +2,10 @@
 const { plan, hasLoadFailed, loadPlan } = useStoredPlan()
 const { status, saveNow } = useAutoSave()
 
-useHead({ title: () => ['Business Plan', plan.value?.businessName].filter(Boolean).join(' • ') })
+useHead({
+  title: () =>
+    ['Business Plan', plan.value?.businessName].filter(Boolean).join(' - '),
+})
 
 onMounted(async () => {
   await loadPlan()

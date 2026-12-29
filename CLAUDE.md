@@ -8,7 +8,7 @@ This project is a web application for start-up founders to define their business
 
 The design/ folder holds mockups of all the application's views. The application is based on a self-developed six-canvas framework. Each canvas is a grid of numbered boxes, and each box contains a fixed title and a text area input that fills the remaining space. Below are some additional comments in regards to individual design elements:
 
-- Header: Contains "Business Plan • {BUSINESS NAME}", with {BUSINESS NAME} being implemented as an "invisible" text input that fills the available width.
+- Header: Contains "Business Plan - {BUSINESS NAME}", with {BUSINESS NAME} being implemented as an "invisible" text input that fills the available width.
 - Canvas boxes: Must follow the layout, proportions, and color groupings in the mockups. The boxes fill the space and the content scrolls vertically inside itself if required.
 - Separation lines: 2px-wide lines, which applies to both the section separators and the canvas grid lines.
 - Navigation tabs: Contains one tab for each canvas, with the active one in a more opaque color.
